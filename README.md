@@ -1,1 +1,1 @@
-trabalho da dashboard em html e css puro
+dashboard 2.0 com atualizações complementares
